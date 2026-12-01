@@ -1,5 +1,5 @@
 {
-	"lastUpdate": 1795694714732.828,
+	"lastUpdate": 1796105370063.581,
 	"profiles": [
 		{
 			"id": 1750,
@@ -15,20 +15,20 @@
 			"totalScores": 1,
 			"rankingData": {
 				"ktLampRating": {
-					"ranking": 482,
-					"outOf": 653
+					"ranking": 483,
+					"outOf": 654
 				},
 				"ktLampRatingHC": {
-					"ranking": 228,
-					"outOf": 653
+					"ranking": 229,
+					"outOf": 654
 				},
 				"ktLampRatingEXHC": {
 					"ranking": 158,
-					"outOf": 653
+					"outOf": 654
 				},
 				"BPI": {
-					"ranking": 653,
-					"outOf": 653
+					"ranking": 654,
+					"outOf": 654
 				}
 			},
 			"playtime": 0
@@ -47,20 +47,20 @@
 			"totalScores": 3,
 			"rankingData": {
 				"ktLampRating": {
-					"ranking": 482,
-					"outOf": 653
+					"ranking": 483,
+					"outOf": 654
 				},
 				"ktLampRatingHC": {
-					"ranking": 228,
-					"outOf": 653
+					"ranking": 229,
+					"outOf": 654
 				},
 				"ktLampRatingEXHC": {
 					"ranking": 158,
-					"outOf": 653
+					"outOf": 654
 				},
 				"BPI": {
-					"ranking": 653,
-					"outOf": 653
+					"ranking": 654,
+					"outOf": 654
 				}
 			},
 			"playtime": 191043
