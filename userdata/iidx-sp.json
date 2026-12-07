@@ -1,5 +1,5 @@
 {
-	"lastUpdate": 1795147204205.865,
+	"lastUpdate": 1796659408567.7422,
 	"profiles": [
 		{
 			"id": 1750,
@@ -15,20 +15,20 @@
 			"totalScores": 1,
 			"rankingData": {
 				"ktLampRating": {
-					"ranking": 1187,
-					"outOf": 1237
+					"ranking": 1201,
+					"outOf": 1250
 				},
 				"ktLampRatingHC": {
-					"ranking": 1042,
-					"outOf": 1237
+					"ranking": 1053,
+					"outOf": 1250
 				},
 				"ktLampRatingEXHC": {
-					"ranking": 1004,
-					"outOf": 1237
+					"ranking": 1016,
+					"outOf": 1250
 				},
 				"BPI": {
-					"ranking": 1237,
-					"outOf": 1237
+					"ranking": 1250,
+					"outOf": 1250
 				}
 			},
 			"playtime": 0
@@ -47,20 +47,20 @@
 			"totalScores": 9,
 			"rankingData": {
 				"ktLampRating": {
-					"ranking": 1143,
-					"outOf": 1237
+					"ranking": 1159,
+					"outOf": 1250
 				},
 				"ktLampRatingHC": {
-					"ranking": 1020,
-					"outOf": 1237
+					"ranking": 1031,
+					"outOf": 1250
 				},
 				"ktLampRatingEXHC": {
-					"ranking": 1004,
-					"outOf": 1237
+					"ranking": 1016,
+					"outOf": 1250
 				},
 				"BPI": {
-					"ranking": 1237,
-					"outOf": 1237
+					"ranking": 1250,
+					"outOf": 1250
 				}
 			},
 			"playtime": 2040000
@@ -69,35 +69,35 @@
 			"id": 397,
 			"name": "The_Manwich",
 			"ratings": {
-				"BPI": -7.340999999999998,
-				"ktLampRating": 12.395,
-				"ktLampRatingHC": 12.030000000000005,
+				"BPI": -6.897000000000001,
+				"ktLampRating": 12.405000000000001,
+				"ktLampRatingHC": 12.060000000000002,
 				"ktLampRatingEXHC": 10.770000000000001
 			},
 			"classes": {
 				"dan": "DAN_10"
 			},
-			"mostRecentScoreTimeAchieved": 1795056780000,
-			"totalScores": 3718,
+			"mostRecentScoreTimeAchieved": 1796419080000,
+			"totalScores": 3756,
 			"rankingData": {
 				"ktLampRating": {
-					"ranking": 348,
-					"outOf": 1237
+					"ranking": 347,
+					"outOf": 1250
 				},
 				"ktLampRatingHC": {
-					"ranking": 336,
-					"outOf": 1237
+					"ranking": 338,
+					"outOf": 1250
 				},
 				"ktLampRatingEXHC": {
-					"ranking": 314,
-					"outOf": 1237
+					"ranking": 318,
+					"outOf": 1250
 				},
 				"BPI": {
-					"ranking": 330,
-					"outOf": 1237
+					"ranking": 323,
+					"outOf": 1250
 				}
 			},
-			"playtime": 1062548813
+			"playtime": 1075028813
 		}
 	]
 }
