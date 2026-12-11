@@ -1,5 +1,5 @@
 {
-	"lastUpdate": 1796012339686.6602,
+	"lastUpdate": 1796984220274.039,
 	"profiles": [
 		{
 			"id": 1751,
@@ -17,11 +17,11 @@
 			"rankingData": {
 				"VF6": {
 					"ranking": 30,
-					"outOf": 1668
+					"outOf": 1683
 				},
 				"VF7": {
 					"ranking": 30,
-					"outOf": 1668
+					"outOf": 1683
 				}
 			},
 			"playtime": 6960762232
@@ -37,19 +37,19 @@
 				"dan": "INF",
 				"vfClass": "IMPERIAL_I"
 			},
-			"mostRecentScoreTimeAchieved": 1794786871000,
-			"totalScores": 27306,
+			"mostRecentScoreTimeAchieved": 1795740254000,
+			"totalScores": 27316,
 			"rankingData": {
 				"VF6": {
 					"ranking": 167,
-					"outOf": 1668
+					"outOf": 1683
 				},
 				"VF7": {
 					"ranking": 154,
-					"outOf": 1668
+					"outOf": 1683
 				}
 			},
-			"playtime": 5420483029
+			"playtime": 5424039029
 		},
 		{
 			"id": 2024,
@@ -63,18 +63,18 @@
 				"vfClass": "IMPERIAL_I"
 			},
 			"mostRecentScoreTimeAchieved": 1795480897000,
-			"totalScores": 4167,
+			"totalScores": 4168,
 			"rankingData": {
 				"VF6": {
-					"ranking": 193,
-					"outOf": 1668
+					"ranking": 194,
+					"outOf": 1683
 				},
 				"VF7": {
 					"ranking": 188,
-					"outOf": 1668
+					"outOf": 1683
 				}
 			},
-			"playtime": 1064526393
+			"playtime": 1064727393
 		},
 		{
 			"id": 1085,
@@ -91,12 +91,12 @@
 			"totalScores": 4266,
 			"rankingData": {
 				"VF6": {
-					"ranking": 369,
-					"outOf": 1668
+					"ranking": 372,
+					"outOf": 1683
 				},
 				"VF7": {
-					"ranking": 377,
-					"outOf": 1668
+					"ranking": 378,
+					"outOf": 1683
 				}
 			},
 			"playtime": 1060251097
@@ -115,12 +115,12 @@
 			"totalScores": 94,
 			"rankingData": {
 				"VF6": {
-					"ranking": 1372,
-					"outOf": 1668
+					"ranking": 1388,
+					"outOf": 1683
 				},
 				"VF7": {
-					"ranking": 1372,
-					"outOf": 1668
+					"ranking": 1388,
+					"outOf": 1683
 				}
 			},
 			"playtime": 27890000
@@ -141,11 +141,11 @@
 			"rankingData": {
 				"VF6": {
 					"ranking": 51,
-					"outOf": 1668
+					"outOf": 1683
 				},
 				"VF7": {
 					"ranking": 45,
-					"outOf": 1668
+					"outOf": 1683
 				}
 			},
 			"playtime": 3051354143
@@ -165,12 +165,12 @@
 			"totalScores": 7486,
 			"rankingData": {
 				"VF6": {
-					"ranking": 64,
-					"outOf": 1668
+					"ranking": 65,
+					"outOf": 1683
 				},
 				"VF7": {
 					"ranking": 76,
-					"outOf": 1668
+					"outOf": 1683
 				}
 			},
 			"playtime": 1940769000
