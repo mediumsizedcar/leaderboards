@@ -1,5 +1,5 @@
 {
-	"lastUpdate": 1797101125583.814,
+	"lastUpdate": 1797432466740.49,
 	"profiles": [
 		{
 			"id": 2024,
@@ -16,8 +16,8 @@
 			"totalScores": 6818,
 			"rankingData": {
 				"naiveRate": {
-					"ranking": 119,
-					"outOf": 1890
+					"ranking": 120,
+					"outOf": 1901
 				}
 			},
 			"playtime": 2310158000
@@ -35,8 +35,8 @@
 			"totalScores": 28,
 			"rankingData": {
 				"naiveRate": {
-					"ranking": 1746,
-					"outOf": 1890
+					"ranking": 1755,
+					"outOf": 1901
 				}
 			},
 			"playtime": 15066000
@@ -56,8 +56,8 @@
 			"totalScores": 3810,
 			"rankingData": {
 				"naiveRate": {
-					"ranking": 425,
-					"outOf": 1890
+					"ranking": 427,
+					"outOf": 1901
 				}
 			},
 			"playtime": 981049000
@@ -77,8 +77,8 @@
 			"totalScores": 1076,
 			"rankingData": {
 				"naiveRate": {
-					"ranking": 463,
-					"outOf": 1890
+					"ranking": 466,
+					"outOf": 1901
 				}
 			},
 			"playtime": 301348000
@@ -98,8 +98,8 @@
 			"totalScores": 1309,
 			"rankingData": {
 				"naiveRate": {
-					"ranking": 469,
-					"outOf": 1890
+					"ranking": 471,
+					"outOf": 1901
 				}
 			},
 			"playtime": 211620000
