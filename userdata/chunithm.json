@@ -1,5 +1,5 @@
 {
-	"lastUpdate": 1795897388434.4348,
+	"lastUpdate": 1797459844242.393,
 	"profiles": [
 		{
 			"id": 1751,
@@ -14,8 +14,8 @@
 			"totalScores": 330,
 			"rankingData": {
 				"naiveRating": {
-					"ranking": 1123,
-					"outOf": 2214
+					"ranking": 1155,
+					"outOf": 2271
 				}
 			},
 			"playtime": 179971000
@@ -34,8 +34,8 @@
 			"totalScores": 3425,
 			"rankingData": {
 				"naiveRating": {
-					"ranking": 575,
-					"outOf": 2214
+					"ranking": 585,
+					"outOf": 2271
 				}
 			},
 			"playtime": 1256993000
@@ -55,8 +55,8 @@
 			"totalScores": 6419,
 			"rankingData": {
 				"naiveRating": {
-					"ranking": 70,
-					"outOf": 2214
+					"ranking": 72,
+					"outOf": 2271
 				}
 			},
 			"playtime": 1790575000
@@ -74,8 +74,8 @@
 			"totalScores": 58,
 			"rankingData": {
 				"naiveRating": {
-					"ranking": 1842,
-					"outOf": 2214
+					"ranking": 1884,
+					"outOf": 2271
 				}
 			},
 			"playtime": 15768000
@@ -94,8 +94,8 @@
 			"totalScores": 3129,
 			"rankingData": {
 				"naiveRating": {
-					"ranking": 374,
-					"outOf": 2214
+					"ranking": 381,
+					"outOf": 2271
 				}
 			},
 			"playtime": 814827000
@@ -111,15 +111,15 @@
 				"colour": "RAINBOW_EX_III",
 				"emblem": "DAN_V"
 			},
-			"mostRecentScoreTimeAchieved": 1795571250000,
-			"totalScores": 17208,
+			"mostRecentScoreTimeAchieved": 1797034222000,
+			"totalScores": 17485,
 			"rankingData": {
 				"naiveRating": {
-					"ranking": 19,
-					"outOf": 2214
+					"ranking": 20,
+					"outOf": 2271
 				}
 			},
-			"playtime": 1848158000
+			"playtime": 1908009000
 		},
 		{
 			"id": 397,
@@ -134,8 +134,8 @@
 			"totalScores": 1054,
 			"rankingData": {
 				"naiveRating": {
-					"ranking": 513,
-					"outOf": 2214
+					"ranking": 522,
+					"outOf": 2271
 				}
 			},
 			"playtime": 488836381
