@@ -1,5 +1,5 @@
 {
-	"lastUpdate": 1795251013203.634,
+	"lastUpdate": 1797497427858.2449,
 	"profiles": [
 		{
 			"id": 1750,
@@ -15,8 +15,8 @@
 			"totalScores": 805,
 			"rankingData": {
 				"naivePotential": {
-					"ranking": 55,
-					"outOf": 65
+					"ranking": 57,
+					"outOf": 67
 				}
 			},
 			"playtime": 191000000
