@@ -1,30 +1,30 @@
 {
-	"lastUpdate": 1797560247882.802,
+	"lastUpdate": 1797869971311.9011,
 	"profiles": [
 		{
 			"id": 1751,
 			"name": "Andripula",
 			"ratings": {
-				"VF6": 20.859999999999978,
-				"VF7": 21.333000000000002
+				"VF6": 20.87099999999998,
+				"VF7": 21.338
 			},
 			"classes": {
 				"dan": "INF",
 				"vfClass": "IMPERIAL_II"
 			},
-			"mostRecentScoreTimeAchieved": 1797403999000,
-			"totalScores": 29386,
+			"mostRecentScoreTimeAchieved": 1797659865000,
+			"totalScores": 29431,
 			"rankingData": {
 				"VF6": {
 					"ranking": 30,
-					"outOf": 1689
+					"outOf": 1693
 				},
 				"VF7": {
 					"ranking": 29,
-					"outOf": 1689
+					"outOf": 1693
 				}
 			},
-			"playtime": 6989678232
+			"playtime": 6999292232
 		},
 		{
 			"id": 1552,
@@ -42,11 +42,11 @@
 			"rankingData": {
 				"VF6": {
 					"ranking": 168,
-					"outOf": 1689
+					"outOf": 1693
 				},
 				"VF7": {
 					"ranking": 154,
-					"outOf": 1689
+					"outOf": 1693
 				}
 			},
 			"playtime": 5424039029
@@ -67,11 +67,11 @@
 			"rankingData": {
 				"VF6": {
 					"ranking": 195,
-					"outOf": 1689
+					"outOf": 1693
 				},
 				"VF7": {
 					"ranking": 188,
-					"outOf": 1689
+					"outOf": 1693
 				}
 			},
 			"playtime": 1064727393
@@ -92,11 +92,11 @@
 			"rankingData": {
 				"VF6": {
 					"ranking": 372,
-					"outOf": 1689
+					"outOf": 1693
 				},
 				"VF7": {
 					"ranking": 378,
-					"outOf": 1689
+					"outOf": 1693
 				}
 			},
 			"playtime": 1060251097
@@ -115,12 +115,12 @@
 			"totalScores": 94,
 			"rankingData": {
 				"VF6": {
-					"ranking": 1396,
-					"outOf": 1689
+					"ranking": 1400,
+					"outOf": 1693
 				},
 				"VF7": {
-					"ranking": 1396,
-					"outOf": 1689
+					"ranking": 1400,
+					"outOf": 1693
 				}
 			},
 			"playtime": 27890000
@@ -141,11 +141,11 @@
 			"rankingData": {
 				"VF6": {
 					"ranking": 51,
-					"outOf": 1689
+					"outOf": 1693
 				},
 				"VF7": {
 					"ranking": 45,
-					"outOf": 1689
+					"outOf": 1693
 				}
 			},
 			"playtime": 3051354143
@@ -154,26 +154,26 @@
 			"id": 397,
 			"name": "The_Manwich",
 			"ratings": {
-				"VF6": 20.620000000000022,
-				"VF7": 20.816999999999997
+				"VF6": 20.621000000000024,
+				"VF7": 20.824999999999996
 			},
 			"classes": {
 				"dan": "INF",
 				"vfClass": "IMPERIAL_I"
 			},
-			"mostRecentScoreTimeAchieved": 1793120940000,
-			"totalScores": 7486,
+			"mostRecentScoreTimeAchieved": 1797718065000,
+			"totalScores": 7768,
 			"rankingData": {
 				"VF6": {
 					"ranking": 65,
-					"outOf": 1689
+					"outOf": 1693
 				},
 				"VF7": {
-					"ranking": 76,
-					"outOf": 1689
+					"ranking": 73,
+					"outOf": 1693
 				}
 			},
-			"playtime": 1940769000
+			"playtime": 1948845000
 		}
 	]
 }
