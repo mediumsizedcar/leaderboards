@@ -1,26 +1,26 @@
 {
-	"lastUpdate": 1797994081007.882,
+	"lastUpdate": 1798159788022.9648,
 	"profiles": [
 		{
 			"id": 2024,
 			"name": "ItzFishy",
 			"ratings": {
-				"naiveRate": 16247
+				"naiveRate": 16274
 			},
 			"classes": {
 				"dan": "SHINDAN_8",
-				"colour": "RAINBOW_EX_I",
+				"colour": "RAINBOW_EX_II",
 				"matchingClass": "SSS5"
 			},
-			"mostRecentScoreTimeAchieved": 1793906056000,
-			"totalScores": 6818,
+			"mostRecentScoreTimeAchieved": 1796999055000,
+			"totalScores": 7126,
 			"rankingData": {
 				"naiveRate": {
-					"ranking": 120,
-					"outOf": 1912
+					"ranking": 111,
+					"outOf": 1916
 				}
 			},
-			"playtime": 2310158000
+			"playtime": 2520067000
 		},
 		{
 			"id": 1085,
@@ -35,8 +35,8 @@
 			"totalScores": 28,
 			"rankingData": {
 				"naiveRate": {
-					"ranking": 1763,
-					"outOf": 1912
+					"ranking": 1766,
+					"outOf": 1916
 				}
 			},
 			"playtime": 15066000
@@ -56,8 +56,8 @@
 			"totalScores": 3810,
 			"rankingData": {
 				"naiveRate": {
-					"ranking": 429,
-					"outOf": 1912
+					"ranking": 431,
+					"outOf": 1916
 				}
 			},
 			"playtime": 981049000
@@ -77,8 +77,8 @@
 			"totalScores": 1076,
 			"rankingData": {
 				"naiveRate": {
-					"ranking": 468,
-					"outOf": 1912
+					"ranking": 469,
+					"outOf": 1916
 				}
 			},
 			"playtime": 301348000
@@ -98,8 +98,8 @@
 			"totalScores": 1309,
 			"rankingData": {
 				"naiveRate": {
-					"ranking": 473,
-					"outOf": 1912
+					"ranking": 474,
+					"outOf": 1916
 				}
 			},
 			"playtime": 211620000
