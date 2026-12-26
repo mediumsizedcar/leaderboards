@@ -1,5 +1,5 @@
 {
-	"lastUpdate": 1798043836391.98,
+	"lastUpdate": 1798259726497.3801,
 	"profiles": [
 		{
 			"id": 1750,
@@ -16,11 +16,11 @@
 			"rankingData": {
 				"jubility": {
 					"ranking": 232,
-					"outOf": 240
+					"outOf": 241
 				},
 				"naiveJubility": {
 					"ranking": 232,
-					"outOf": 240
+					"outOf": 241
 				}
 			},
 			"playtime": 540000
@@ -40,11 +40,11 @@
 			"rankingData": {
 				"jubility": {
 					"ranking": 165,
-					"outOf": 240
+					"outOf": 241
 				},
 				"naiveJubility": {
 					"ranking": 164,
-					"outOf": 240
+					"outOf": 241
 				}
 			},
 			"playtime": 28238000
