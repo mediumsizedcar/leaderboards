@@ -1,5 +1,5 @@
 {
-	"lastUpdate": 1797814568645.511,
+	"lastUpdate": 1798743581249.511,
 	"profiles": [
 		{
 			"id": 1751,
@@ -17,20 +17,20 @@
 			"totalScores": 115,
 			"rankingData": {
 				"naiveRating": {
-					"ranking": 507,
-					"outOf": 975
+					"ranking": 510,
+					"outOf": 985
 				},
 				"naiveRatingRefresh": {
-					"ranking": 504,
-					"outOf": 975
+					"ranking": 505,
+					"outOf": 985
 				},
 				"scoreRating": {
-					"ranking": 504,
-					"outOf": 975
+					"ranking": 505,
+					"outOf": 985
 				},
 				"starRating": {
-					"ranking": 391,
-					"outOf": 975
+					"ranking": 395,
+					"outOf": 985
 				}
 			},
 			"playtime": 37785900
@@ -39,35 +39,35 @@
 			"id": 1552,
 			"name": "eclair",
 			"ratings": {
-				"starRating": 0.469,
-				"naiveRating": 16.16,
-				"scoreRating": 16.2,
-				"naiveRatingRefresh": 19.909
+				"starRating": 0.475,
+				"naiveRating": 16.17,
+				"scoreRating": 16.221,
+				"naiveRatingRefresh": 19.94
 			},
 			"classes": {
 				"colour": "RAINBOW"
 			},
-			"mostRecentScoreTimeAchieved": 1797787607000,
-			"totalScores": 2831,
+			"mostRecentScoreTimeAchieved": 1798209981000,
+			"totalScores": 2890,
 			"rankingData": {
 				"naiveRating": {
-					"ranking": 89,
-					"outOf": 975
+					"ranking": 90,
+					"outOf": 985
 				},
 				"naiveRatingRefresh": {
-					"ranking": 66,
-					"outOf": 975
+					"ranking": 65,
+					"outOf": 985
 				},
 				"scoreRating": {
 					"ranking": 85,
-					"outOf": 975
+					"outOf": 985
 				},
 				"starRating": {
-					"ranking": 39,
-					"outOf": 975
+					"ranking": 40,
+					"outOf": 985
 				}
 			},
-			"playtime": 953225400
+			"playtime": 965029400
 		},
 		{
 			"id": 2024,
@@ -85,20 +85,20 @@
 			"totalScores": 765,
 			"rankingData": {
 				"naiveRating": {
-					"ranking": 67,
-					"outOf": 975
+					"ranking": 68,
+					"outOf": 985
 				},
 				"naiveRatingRefresh": {
-					"ranking": 55,
-					"outOf": 975
+					"ranking": 56,
+					"outOf": 985
 				},
 				"scoreRating": {
-					"ranking": 64,
-					"outOf": 975
+					"ranking": 66,
+					"outOf": 985
 				},
 				"starRating": {
 					"ranking": 44,
-					"outOf": 975
+					"outOf": 985
 				}
 			},
 			"playtime": 311449000
@@ -108,68 +108,68 @@
 			"name": "Litter",
 			"ratings": {
 				"starRating": 0.806,
-				"naiveRating": 16.65,
-				"scoreRating": 16.929,
-				"naiveRatingRefresh": 21.12
+				"naiveRating": 16.66,
+				"scoreRating": 16.94,
+				"naiveRatingRefresh": 21.134
 			},
 			"classes": {
 				"colour": "RAINBOW_EX"
 			},
-			"mostRecentScoreTimeAchieved": 1794787455000,
-			"totalScores": 4107,
+			"mostRecentScoreTimeAchieved": 1797852194000,
+			"totalScores": 4262,
 			"rankingData": {
 				"naiveRating": {
-					"ranking": 35,
-					"outOf": 975
+					"ranking": 34,
+					"outOf": 985
 				},
 				"naiveRatingRefresh": {
 					"ranking": 11,
-					"outOf": 975
+					"outOf": 985
 				},
 				"scoreRating": {
 					"ranking": 20,
-					"outOf": 975
+					"outOf": 985
 				},
 				"starRating": {
-					"ranking": 9,
-					"outOf": 975
+					"ranking": 10,
+					"outOf": 985
 				}
 			},
-			"playtime": 1217579400
+			"playtime": 1254959400
 		},
 		{
 			"id": 1750,
 			"name": "ryona",
 			"ratings": {
-				"starRating": 0.885,
-				"naiveRating": 16.78,
+				"starRating": 0.889,
+				"naiveRating": 16.79,
 				"scoreRating": 17.094,
-				"naiveRatingRefresh": 21.397
+				"naiveRatingRefresh": 21.401
 			},
 			"classes": {
 				"colour": "RAINBOW_EX"
 			},
-			"mostRecentScoreTimeAchieved": 1797634687000,
-			"totalScores": 7434,
+			"mostRecentScoreTimeAchieved": 1798154154000,
+			"totalScores": 7493,
 			"rankingData": {
 				"naiveRating": {
 					"ranking": 21,
-					"outOf": 975
+					"outOf": 985
 				},
 				"naiveRatingRefresh": {
 					"ranking": 7,
-					"outOf": 975
+					"outOf": 985
 				},
 				"scoreRating": {
 					"ranking": 12,
-					"outOf": 975
+					"outOf": 985
 				},
 				"starRating": {
 					"ranking": 5,
-					"outOf": 975
+					"outOf": 985
 				}
 			},
-			"playtime": 2261991300
+			"playtime": 2277756300
 		},
 		{
 			"id": 1703,
@@ -187,20 +187,20 @@
 			"totalScores": 381,
 			"rankingData": {
 				"naiveRating": {
-					"ranking": 230,
-					"outOf": 975
+					"ranking": 231,
+					"outOf": 985
 				},
 				"naiveRatingRefresh": {
-					"ranking": 248,
-					"outOf": 975
+					"ranking": 250,
+					"outOf": 985
 				},
 				"scoreRating": {
-					"ranking": 246,
-					"outOf": 975
+					"ranking": 247,
+					"outOf": 985
 				},
 				"starRating": {
 					"ranking": 195,
-					"outOf": 975
+					"outOf": 985
 				}
 			},
 			"playtime": 140246100
@@ -221,20 +221,20 @@
 			"totalScores": 579,
 			"rankingData": {
 				"naiveRating": {
-					"ranking": 92,
-					"outOf": 975
+					"ranking": 94,
+					"outOf": 985
 				},
 				"naiveRatingRefresh": {
-					"ranking": 103,
-					"outOf": 975
+					"ranking": 104,
+					"outOf": 985
 				},
 				"scoreRating": {
-					"ranking": 103,
-					"outOf": 975
+					"ranking": 104,
+					"outOf": 985
 				},
 				"starRating": {
 					"ranking": 118,
-					"outOf": 975
+					"outOf": 985
 				}
 			},
 			"playtime": 165351000
