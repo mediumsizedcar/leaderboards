@@ -1,5 +1,5 @@
 {
-	"lastUpdate": 1797869971311.9011,
+	"lastUpdate": 1798856159586.3088,
 	"profiles": [
 		{
 			"id": 1751,
@@ -17,11 +17,11 @@
 			"rankingData": {
 				"VF6": {
 					"ranking": 30,
-					"outOf": 1693
+					"outOf": 1709
 				},
 				"VF7": {
 					"ranking": 29,
-					"outOf": 1693
+					"outOf": 1709
 				}
 			},
 			"playtime": 6999292232
@@ -30,51 +30,51 @@
 			"id": 1552,
 			"name": "eclair",
 			"ratings": {
-				"VF6": 19.96299999999999,
-				"VF7": 20.323999999999984
+				"VF6": 19.96399999999999,
+				"VF7": 20.324999999999985
 			},
 			"classes": {
 				"dan": "INF",
 				"vfClass": "IMPERIAL_I"
 			},
-			"mostRecentScoreTimeAchieved": 1795740254000,
-			"totalScores": 27316,
+			"mostRecentScoreTimeAchieved": 1797826012000,
+			"totalScores": 27487,
 			"rankingData": {
 				"VF6": {
-					"ranking": 168,
-					"outOf": 1693
+					"ranking": 170,
+					"outOf": 1709
 				},
 				"VF7": {
-					"ranking": 154,
-					"outOf": 1693
+					"ranking": 155,
+					"outOf": 1709
 				}
 			},
-			"playtime": 5424039029
+			"playtime": 5466696029
 		},
 		{
 			"id": 2024,
 			"name": "ItzFishy",
 			"ratings": {
-				"VF6": 19.75700000000001,
-				"VF7": 20.167
+				"VF6": 19.809000000000008,
+				"VF7": 20.239
 			},
 			"classes": {
 				"dan": "INF",
 				"vfClass": "IMPERIAL_I"
 			},
-			"mostRecentScoreTimeAchieved": 1795480897000,
-			"totalScores": 4168,
+			"mostRecentScoreTimeAchieved": 1796948808000,
+			"totalScores": 4318,
 			"rankingData": {
 				"VF6": {
-					"ranking": 195,
-					"outOf": 1693
+					"ranking": 181,
+					"outOf": 1709
 				},
 				"VF7": {
-					"ranking": 188,
-					"outOf": 1693
+					"ranking": 176,
+					"outOf": 1709
 				}
 			},
-			"playtime": 1064727393
+			"playtime": 1153061393
 		},
 		{
 			"id": 1085,
@@ -91,12 +91,12 @@
 			"totalScores": 4266,
 			"rankingData": {
 				"VF6": {
-					"ranking": 372,
-					"outOf": 1693
+					"ranking": 374,
+					"outOf": 1709
 				},
 				"VF7": {
-					"ranking": 378,
-					"outOf": 1693
+					"ranking": 380,
+					"outOf": 1709
 				}
 			},
 			"playtime": 1060251097
@@ -115,12 +115,12 @@
 			"totalScores": 94,
 			"rankingData": {
 				"VF6": {
-					"ranking": 1400,
-					"outOf": 1693
+					"ranking": 1410,
+					"outOf": 1709
 				},
 				"VF7": {
-					"ranking": 1400,
-					"outOf": 1693
+					"ranking": 1410,
+					"outOf": 1709
 				}
 			},
 			"playtime": 27890000
@@ -140,12 +140,12 @@
 			"totalScores": 11708,
 			"rankingData": {
 				"VF6": {
-					"ranking": 51,
-					"outOf": 1693
+					"ranking": 52,
+					"outOf": 1709
 				},
 				"VF7": {
 					"ranking": 45,
-					"outOf": 1693
+					"outOf": 1709
 				}
 			},
 			"playtime": 3051354143
@@ -165,12 +165,12 @@
 			"totalScores": 7768,
 			"rankingData": {
 				"VF6": {
-					"ranking": 65,
-					"outOf": 1693
+					"ranking": 67,
+					"outOf": 1709
 				},
 				"VF7": {
-					"ranking": 73,
-					"outOf": 1693
+					"ranking": 75,
+					"outOf": 1709
 				}
 			},
 			"playtime": 1948845000
